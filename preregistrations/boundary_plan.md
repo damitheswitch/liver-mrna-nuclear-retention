@@ -1,0 +1,17 @@
+# Boundary comparison specification
+
+Recorded on 3 December 2026 before computing matched-bin expression outcomes.
+
+The public GEO small tables and project archives store per-nucleus counts, summed compartment areas, centroid summaries and some original archive member names. Published Xenium sample archive GSM9295277 names transcript coordinates, cell and nuclear outlines, and morphology. The complete original sample archive is 21,269,406,500 bytes. A smaller QC-passing young SBR archive, GSM9295279, is 12,375,379,270 bytes. The raw archive server supports HTTP byte ranges. Local pooled counts cannot recover any of these original coordinate assignments. Source-size checks do not establish a file checksum.
+
+The checksummed HiVis 2 µm bin data and masks provide a parallel, same-cell comparison. Treat a sequenced bin as the smallest resolved observation, with 4 µm² sampled area. Use full-resolution coordinates and published pixel calibration. Geometry choices are exploratory. Restrict to published mono- and binucleate hepatocyte classes, form a single union for nuclei within each cell, clip to owner outline, check coverage and exclude ambiguous overlaps, barely sampled cells and near-edge tissue. Compare geometries using the same nuclear bin counts and shared eligible cells.
+
+1. Measure all cytoplasmic bins under the cell outline.
+2. Measure 3 µm cytoplasmic bins clipped to the same cell.
+3. Measure bins up to 3 µm from the nearest nucleus, rejecting nuclear bins, ambiguous overlaps and distance ties, and allowing bins outside the original cell. Save the portion of the unbounded ring containing another cell or no cell assignment. This is the bin-level analogue of the GEO geometry.
+
+Use most and least crowded categories from 20 µm nuclear centroid counts, separation by cell type of the mono- versus binucleate classes, and central versus portal zones from the published annotations. Use equal-area support through the observed bin count in each compartment. Missing low-count ratios are undefined. Stratify primary descriptive diagnostics by abundance and save a coverage curve at 1, 20, 100 and 200 UMIs in each of the three involved compartments. Compare rank, signed difference, median and 90th-percentile absolute log₂ density error and sign agreement.
+
+The candidate gene rule uses replicate 1 only for gene selection. Require at least 20 UMIs per compartment and observed absolute deviation from whole-cell density at most log₂(1.25) in replicate 1. Assess the retained set without any further selection in replicate 2. Report coverage, the fraction of measurable retained genes within the 25% ratio margin, fraction of the full retained set both measurable and within margin, and the same results for all replicate-1 count-eligible genes. The 25% threshold is an exploratory calibration target. Replicate 2 is one sample on the same platform, which limits population inference.
+
+Generate randomly sampled, unlabeled tiles from most and least crowded neighborhoods, with the surrounding cell outlines, focal cell, focal nucleus and 3 µm buffer. Keep crowding group and matched ID in a separate key. Tile overlay review can document registration, edge truncation and spillover, while independent masked scoring requires a separate reader. The Visium result does not locate individual molecules inside a 2 µm bin. A matched molecule-level Xenium boundary test uses original transcripts and the corresponding cell and nucleus polygons.

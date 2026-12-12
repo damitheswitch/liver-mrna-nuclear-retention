@@ -1,0 +1,6 @@
+liver	path	bytes	sha256	footer
+SNT334.KWRF.825	raw_data\mouse_SNT334_liver_young\transcripts.parquet	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	Parquet file size is 0 bytes
+SNT334.KWRF.825	raw_data\mouse_JAX_liver_SNT334.KWRF.825\transcripts.parquet	3728736256	68a121c1f3bb7c2144af5995473a5661e647fc92ab0235e6d7a335dac680c745	Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+SNT478.QBJJ.723	raw_data\mouse_JAX_liver_SNT478.QBJJ.723\transcripts.parquet	3839885312	e99f51b18aa9b5048dec269ee0fa3473608994867c5cbcaa1e7861476089d5ee	Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+SNT725.BNHM.796	raw_data\mouse_SNT725_liver_young\transcripts.parquet	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	Parquet file size is 0 bytes
+SNT725.BNHM.796	raw_data\mouse_JAX_liver_SNT725.BNHM.796\gene_panel.json	255925	f08fbddb899eecb017cf5669d077cec16d37e3869a4898bf1f6d6296a95c4042	

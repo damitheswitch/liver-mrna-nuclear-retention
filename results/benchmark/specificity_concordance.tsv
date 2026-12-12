@@ -1,0 +1,177 @@
+GSM	specificity	subset	reference	measured	eligible	spearman
+GSM9295276	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295276	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.36520377893923384
+GSM9295276	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295276	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7307708511455584
+GSM9295276	0-to-1 log2	all	hivis_log2_nc	672	319	0.5736924794463831
+GSM9295276	0-to-1 log2	all	fraction_log2_nc	672	353	0.64135415348084
+GSM9295276	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6275211308553533
+GSM9295276	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.665144146255713
+GSM9295276	1-to-2 log2	all	hivis_log2_nc	197	172	0.6771118547814622
+GSM9295276	1-to-2 log2	all	fraction_log2_nc	197	179	0.6311510053773566
+GSM9295276	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7003421107194692
+GSM9295276	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.6951558091274576
+GSM9295276	at-least-2 log2	all	hivis_log2_nc	360	299	0.7349186325783933
+GSM9295276	at-least-2 log2	all	fraction_log2_nc	360	323	0.6679970742428678
+GSM9295276	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.737158181111543
+GSM9295276	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6573920605103807
+GSM9295277	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295277	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.37750461722613704
+GSM9295277	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295277	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7433998736106465
+GSM9295277	0-to-1 log2	all	hivis_log2_nc	672	319	0.5620648991541964
+GSM9295277	0-to-1 log2	all	fraction_log2_nc	672	353	0.6316751201456153
+GSM9295277	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6454701853474859
+GSM9295277	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6376215867807336
+GSM9295277	1-to-2 log2	all	hivis_log2_nc	197	172	0.6823285529322701
+GSM9295277	1-to-2 log2	all	fraction_log2_nc	197	179	0.6077731048479903
+GSM9295277	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7020422973253162
+GSM9295277	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.6899649987842874
+GSM9295277	at-least-2 log2	all	hivis_log2_nc	360	299	0.73958474557249
+GSM9295277	at-least-2 log2	all	fraction_log2_nc	360	323	0.6665950895995317
+GSM9295277	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7402223085891955
+GSM9295277	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.66994899749835
+GSM9295278	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295278	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.42084653853572046
+GSM9295278	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295278	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7407870008962905
+GSM9295278	0-to-1 log2	all	hivis_log2_nc	672	319	0.6043462027562548
+GSM9295278	0-to-1 log2	all	fraction_log2_nc	672	353	0.6462530063684815
+GSM9295278	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.661367193509098
+GSM9295278	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6700603539200749
+GSM9295278	1-to-2 log2	all	hivis_log2_nc	197	172	0.7097327267624634
+GSM9295278	1-to-2 log2	all	fraction_log2_nc	197	179	0.6063900571213358
+GSM9295278	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7343769438109061
+GSM9295278	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.7133406087610475
+GSM9295278	at-least-2 log2	all	hivis_log2_nc	360	299	0.7551139143902493
+GSM9295278	at-least-2 log2	all	fraction_log2_nc	360	323	0.6633014761968862
+GSM9295278	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.751793237465993
+GSM9295278	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6611049511841667
+GSM9295279	nonhep-enriched	all	hivis_log2_nc	3170	0	
+GSM9295279	nonhep-enriched	all	fraction_log2_nc	3170	1979	0.3875355962468994
+GSM9295279	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295279	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7480713232469672
+GSM9295279	0-to-1 log2	all	hivis_log2_nc	672	319	0.5748044449044775
+GSM9295279	0-to-1 log2	all	fraction_log2_nc	672	353	0.6419821625774236
+GSM9295279	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6177463902190495
+GSM9295279	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6818000703152466
+GSM9295279	1-to-2 log2	all	hivis_log2_nc	197	172	0.6442150543720505
+GSM9295279	1-to-2 log2	all	fraction_log2_nc	197	179	0.6063147322829703
+GSM9295279	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.6598590089156127
+GSM9295279	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.6972479658017201
+GSM9295279	at-least-2 log2	all	hivis_log2_nc	360	299	0.728621130838814
+GSM9295279	at-least-2 log2	all	fraction_log2_nc	360	323	0.6444001450058794
+GSM9295279	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7342518460940536
+GSM9295279	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6573260159328311
+GSM9295280	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295280	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.3782589598887777
+GSM9295280	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295280	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.726047358834244
+GSM9295280	0-to-1 log2	all	hivis_log2_nc	672	319	0.5722008635476429
+GSM9295280	0-to-1 log2	all	fraction_log2_nc	672	353	0.6532213974866542
+GSM9295280	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6652737026169941
+GSM9295280	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6544357201453181
+GSM9295280	1-to-2 log2	all	hivis_log2_nc	197	172	0.6711286887739579
+GSM9295280	1-to-2 log2	all	fraction_log2_nc	197	179	0.6802192163179724
+GSM9295280	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.671687746216048
+GSM9295280	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.7308694890048685
+GSM9295280	at-least-2 log2	all	hivis_log2_nc	360	299	0.7554972952346749
+GSM9295280	at-least-2 log2	all	fraction_log2_nc	360	323	0.6764684516064244
+GSM9295280	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7580466381655655
+GSM9295280	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.67257045919186
+GSM9295281	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295281	nonhep-enriched	all	fraction_log2_nc	3171	1978	0.46639724076104155
+GSM9295281	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295281	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.75081471568591
+GSM9295281	0-to-1 log2	all	hivis_log2_nc	672	319	0.5815394511149229
+GSM9295281	0-to-1 log2	all	fraction_log2_nc	672	353	0.6559950588615303
+GSM9295281	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6309534394357014
+GSM9295281	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.696718621821165
+GSM9295281	1-to-2 log2	all	hivis_log2_nc	197	172	0.6563063796067666
+GSM9295281	1-to-2 log2	all	fraction_log2_nc	197	179	0.6012575063293788
+GSM9295281	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.6895708065519385
+GSM9295281	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.7036262164194718
+GSM9295281	at-least-2 log2	all	hivis_log2_nc	360	299	0.737818230791677
+GSM9295281	at-least-2 log2	all	fraction_log2_nc	360	323	0.6379959560737594
+GSM9295281	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7427516517683638
+GSM9295281	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6653809142178312
+GSM9295282	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295282	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.4763014694961084
+GSM9295282	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295282	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7396544531595273
+GSM9295282	0-to-1 log2	all	hivis_log2_nc	672	319	0.5964670698527238
+GSM9295282	0-to-1 log2	all	fraction_log2_nc	672	353	0.6695848265145332
+GSM9295282	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.664999908264779
+GSM9295282	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6888462439939059
+GSM9295282	1-to-2 log2	all	hivis_log2_nc	197	172	0.6976437598903832
+GSM9295282	1-to-2 log2	all	fraction_log2_nc	197	179	0.6327119034168184
+GSM9295282	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7325834542815675
+GSM9295282	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.7510107378527687
+GSM9295282	at-least-2 log2	all	hivis_log2_nc	360	299	0.7693497340127046
+GSM9295282	at-least-2 log2	all	fraction_log2_nc	360	323	0.6597375792422233
+GSM9295282	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7650361445783134
+GSM9295282	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6466310279965505
+GSM9295283	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295283	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.3697517859630559
+GSM9295283	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295283	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.6967151159188629
+GSM9295283	0-to-1 log2	all	hivis_log2_nc	672	319	0.6051306411545514
+GSM9295283	0-to-1 log2	all	fraction_log2_nc	672	353	0.6285749049529239
+GSM9295283	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6542118462630598
+GSM9295283	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6568235087308099
+GSM9295283	1-to-2 log2	all	hivis_log2_nc	197	172	0.7008770750643243
+GSM9295283	1-to-2 log2	all	fraction_log2_nc	197	179	0.6227836712489278
+GSM9295283	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7226726104084594
+GSM9295283	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.7052886328038858
+GSM9295283	at-least-2 log2	all	hivis_log2_nc	360	299	0.7598464680927476
+GSM9295283	at-least-2 log2	all	fraction_log2_nc	360	323	0.6838476555127517
+GSM9295283	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7566529343179169
+GSM9295283	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.69409506439558
+GSM9295284	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295284	nonhep-enriched	all	fraction_log2_nc	3171	1978	0.3349832328904355
+GSM9295284	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295284	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.6880636407568491
+GSM9295284	0-to-1 log2	all	hivis_log2_nc	672	319	0.6156063316969302
+GSM9295284	0-to-1 log2	all	fraction_log2_nc	672	353	0.6240511660999489
+GSM9295284	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6846848754024001
+GSM9295284	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6608842142271183
+GSM9295284	1-to-2 log2	all	hivis_log2_nc	197	172	0.733592281550765
+GSM9295284	1-to-2 log2	all	fraction_log2_nc	197	179	0.5924528696671061
+GSM9295284	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7604602944225586
+GSM9295284	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.672130776755574
+GSM9295284	at-least-2 log2	all	hivis_log2_nc	360	299	0.7685317950214361
+GSM9295284	at-least-2 log2	all	fraction_log2_nc	360	323	0.6923428918986869
+GSM9295284	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7710128254955305
+GSM9295284	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6928122754854806
+GSM9295285	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295285	nonhep-enriched	all	fraction_log2_nc	3171	1979	0.39344441147067155
+GSM9295285	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295285	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7408150874193028
+GSM9295285	0-to-1 log2	all	hivis_log2_nc	672	319	0.5985061660850536
+GSM9295285	0-to-1 log2	all	fraction_log2_nc	672	353	0.6404808880081363
+GSM9295285	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.6565772036564248
+GSM9295285	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6706345951013711
+GSM9295285	1-to-2 log2	all	hivis_log2_nc	197	172	0.6756355197713331
+GSM9295285	1-to-2 log2	all	fraction_log2_nc	197	179	0.6081999455987278
+GSM9295285	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.7139125025917478
+GSM9295285	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.6989330000961261
+GSM9295285	at-least-2 log2	all	hivis_log2_nc	360	299	0.7678444928284437
+GSM9295285	at-least-2 log2	all	fraction_log2_nc	360	323	0.6678770669213528
+GSM9295285	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.7734900893898172
+GSM9295285	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6516639634959767
+GSM9295287	nonhep-enriched	all	hivis_log2_nc	3171	0	
+GSM9295287	nonhep-enriched	all	fraction_log2_nc	3171	1978	0.36584792778564956
+GSM9295287	nonhep-enriched	fixed	hivis_log2_nc	258	0	
+GSM9295287	nonhep-enriched	fixed	fraction_log2_nc	258	244	0.7237913501769864
+GSM9295287	0-to-1 log2	all	hivis_log2_nc	672	319	0.5664942775181877
+GSM9295287	0-to-1 log2	all	fraction_log2_nc	672	353	0.6282950016805109
+GSM9295287	0-to-1 log2	fixed	hivis_log2_nc	168	162	0.63715191776008
+GSM9295287	0-to-1 log2	fixed	fraction_log2_nc	168	160	0.6237782725887729
+GSM9295287	1-to-2 log2	all	hivis_log2_nc	197	172	0.6584053223527968
+GSM9295287	1-to-2 log2	all	fraction_log2_nc	197	179	0.5961688950264683
+GSM9295287	1-to-2 log2	fixed	hivis_log2_nc	106	105	0.6745905038357868
+GSM9295287	1-to-2 log2	fixed	fraction_log2_nc	106	102	0.6894674047644628
+GSM9295287	at-least-2 log2	all	hivis_log2_nc	360	299	0.7287540122556171
+GSM9295287	at-least-2 log2	all	fraction_log2_nc	360	323	0.6223479984416853
+GSM9295287	at-least-2 log2	fixed	hivis_log2_nc	256	249	0.72789195491644
+GSM9295287	at-least-2 log2	fixed	fraction_log2_nc	256	242	0.6190345552850268

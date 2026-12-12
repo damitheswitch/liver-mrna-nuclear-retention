@@ -1,0 +1,28 @@
+{
+  "replicate": 2,
+  "mask_class_counts": {
+    "BV-Cell": 10875,
+    "Cell-twoNuc": 2934,
+    "Cell-oneNuc": 12486,
+    "Cell-noNuc": 9625
+  },
+  "n_tissue_bins": 2572625,
+  "n_overlap_bins_excluded": 17484,
+  "n_assigned_hepatocyte_bins": 1207179,
+  "agreement_with_published_nuclear_membership": 0.9999403568153522,
+  "microns_per_pixel": 0.32107160828912407,
+  "n_matched": 13895,
+  "n_candidate_hepatocytes": 15420,
+  "near_empty_mask": 319,
+  "n_matched_binucleate": 2627,
+  "n_cells_by_stratum": {
+    "all": 13895,
+    "least_crowded": 7381,
+    "middle": 0,
+    "most_crowded": 6514,
+    "central": 3527,
+    "portal": 5035,
+    "binucleate": 2627,
+    "mononucleate": 11268
+  }
+}

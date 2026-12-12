@@ -1,0 +1,18 @@
+{
+  "status": "estimated",
+  "n": 9,
+  "df": 5,
+  "slope_per_week": 0.00619257392613099,
+  "fold_50w": 1.3629189633252046,
+  "ci_lower": 0.8601527657388945,
+  "ci_upper": 2.1595560400201306,
+  "t_p": 0.1443320514022663,
+  "n_sham": 5,
+  "n_sbr": 4,
+  "n_manifest": 11,
+  "exact_permutation_p": 0.28055555555555556,
+  "unique_permutations": 720,
+  "decision": "inconclusive",
+  "all_animals_passed": false,
+  "section_7_falsification": false
+}

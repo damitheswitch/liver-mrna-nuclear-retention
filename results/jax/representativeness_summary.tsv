@@ -1,0 +1,3 @@
+group	genes	median_geo_dev_min_counts	median_geo_dev_log_nc	geo_rank_interquartile_range	median_baseline_hep_log2_specificity	hivis_paired	hivis_nuclear	hivis_cytoplasmic	fraction_paired	fraction_nuclear_molecule_direction	fraction_cytoplasmic_molecule_direction
+GEO only	777	11023	0.2887922596552464	0.82623294793081	0.7269295941078737	501	183	65	731	30	648
+JAX overlap	18	63589	-0.14813363781997713	0.8537721523074031	3.441865206315864	15	7	1	18	1	17

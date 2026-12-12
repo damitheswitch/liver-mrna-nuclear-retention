@@ -1,0 +1,49 @@
+{
+  "frozen_at": "2026-12-02T13:04:28+08:00",
+  "mode": "real",
+  "project_root": "C:\\Users\\ASUS\\Desktop\\master xidian\\Ageing Research Project\\mRNA_Nuclear_Retention",
+  "frozen_inputs": {
+    "03b_Prereg_GEO_midlife.md": "9f4715f7002923edd1d15026ab59602f1676540d9c159af136b137c4e6ea7c4e",
+    "data/geo_fixed_genes.txt": "ebf10c93495641f82d38d46bb2c0d7aa43ee14d6f67bad9e6c1fca2ac95dc2d5",
+    "data/geo_gse310392_design.tsv": "109837ce96a87af4e527e8d1f93de5ce19a425fd31e314e7dba6cc3dd9d6f81c",
+    "code/ndr.py": "37215d1eafa5660e126d23adc97922ae24ceff7ec3e5ce9e4ec8c2cc9324cb25",
+    "code/hepato_controls.py": "8b77ea0baf30982e5ee00b2db759ca2af00ea7cf9109d10f9642a94c5278ead0",
+    "code/geo_fixed_genes.py": "65709ac4327079d2a473be7c2754602a1ac204a7e2d644282c76b050213b8f2b"
+  },
+  "analysis_sources": {
+    "CONVENTIONS.md": "ce8953e36185096f618ffea223b7827e5244a3ad74bb68bb3b8d643fb247e58c",
+    "run_cohort.py": "585e6443337d69071be7de4edbe20129359260979ccf8a5a248dc3713a651085",
+    "cohort_qc.py": "ae9688d579212bdd5d8cd78651f09a10f580b1ba30805022b56921e3b9c7657e",
+    "cohort_models.py": "f0b63460f4223965f4ff7a1eb22ffe6599531780ab2277778b8b392887c2d0ff",
+    "primary_model.py": "2e74d2cd69b48f56a1428a73d999d279135b65a157d43794e82f034a2f22a53d",
+    "test_cohort.py": "d922d98f59242daea98c702d9fb85cef51518be5cc1ca18abfc79cd3aa38c540"
+  },
+  "reference_sources": {
+    "03b_Prereg_GEO_midlife.md": "9f4715f7002923edd1d15026ab59602f1676540d9c159af136b137c4e6ea7c4e",
+    "geo_fixed_genes.txt": "ebf10c93495641f82d38d46bb2c0d7aa43ee14d6f67bad9e6c1fca2ac95dc2d5",
+    "geo_gse310392_design.tsv": "109837ce96a87af4e527e8d1f93de5ce19a425fd31e314e7dba6cc3dd9d6f81c",
+    "ndr.py": "37215d1eafa5660e126d23adc97922ae24ceff7ec3e5ce9e4ec8c2cc9324cb25",
+    "hepato_controls.py": "8b77ea0baf30982e5ee00b2db759ca2af00ea7cf9109d10f9642a94c5278ead0",
+    "geo_fixed_genes.py": "65709ac4327079d2a473be7c2754602a1ac204a7e2d644282c76b050213b8f2b"
+  },
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.10.9"
+  },
+  "synthetic_fixture_update": {
+    "test_results": "analysis_synthetic/verified/test_results.json",
+    "reason": "Lowered synthetic blank counts so both blank-subtraction models are estimable. Analysis code and frozen inputs are unchanged.",
+    "original_record": "provenance.initial_test.json",
+    "verified_at": "2026-12-02T13:05:48.1600212+08:00"
+  },
+  "figure_fixture_revision": {
+    "original_record": "provenance.before_figure_revision.json",
+    "reason": "Prevent overlapping figure labels and retain distinct passing and failing synthetic input trees. QC and statistical methods unchanged.",
+    "test_results": "analysis_synthetic/final/test_results.json",
+    "verified_at": "2026-12-02T13:12:44.0233401+08:00"
+  }
+}

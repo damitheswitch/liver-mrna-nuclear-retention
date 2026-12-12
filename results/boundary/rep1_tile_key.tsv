@@ -1,0 +1,9 @@
+tile	cell_id	crowding
+1	514babcb-6ef2-4b9d-9aa1-ed855786e4c5	least_crowded
+2	ac9363dd-070a-42cc-8956-259b8164ff28	least_crowded
+3	90fa1e74-879a-4685-826f-782340635404	least_crowded
+4	0dc6428a-b6a9-4dbb-9883-1983de317e86	most_crowded
+5	3104bc46-da12-4815-9d27-863dc11ff522	most_crowded
+6	8535d5df-212b-4d43-9c44-426369870ce3	least_crowded
+7	6fbf2b35-6585-443d-b12a-b8997f5ffd4f	most_crowded
+8	53c57893-81c3-4628-a3a4-dcc435eb8e7e	most_crowded
